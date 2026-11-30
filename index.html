@@ -551,7 +551,7 @@
         <div class="panel-header">
           <div>
             <div class="panel-title">Comparativo Visual</div>
-            <div class="panel-sub">Escudo oficial ao lado da sigla e barra proporcional</div>
+            <div class="panel-sub">Proporção direta de vice-campeonatos entre os clubes do G12</div>
           </div>
         </div>
         <div id="visual-bars-container" class="visual-bars-list"></div>
@@ -1635,7 +1635,7 @@
     const s = fullStats[clubId];
     if (!s) return;
 
-    // 1. Carrasco (Freguesia): quem mais deixou o clube com o vice
+    // 1. Carrasco: quem mais deixou o clube com o vice
     const carrascoMap = {};
     s.records.forEach(r => {
       if (!carrascoMap[r.campeao]) carrascoMap[r.campeao] = [];
@@ -1670,7 +1670,7 @@
       }
     });
 
-    // 2. Maior Seca (Jejum entre títulos)
+    // 2. Maior jejum de títulos
     const titleYears = [...new Set(clubTitleEvents.map(r => r.ano))].sort((a, b) => a - b);
     let secaVal = "—";
     let secaDesc = "Sem títulos registrados na base para calcular intervalo.";
@@ -1783,7 +1783,7 @@
         <div class="raiox-desc">${carrascoDesc}</div>
       </div>
       <div class="raiox-card gold">
-        <div class="raiox-label">⏳ Maior Seca (Jejum)</div>
+        <div class="raiox-label">⏳ Maior jejum de títulos</div>
         <div class="raiox-val">${secaVal}</div>
         <div class="raiox-desc">${secaDesc}</div>
       </div>
