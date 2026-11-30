@@ -208,6 +208,7 @@ window.REGISTROS_OFICIAIS = [
   { ano: 1990, comp: "Supercopa do Brasil", campeao: "GRE", vice: "VAS", fonte: "CBF", obs: "" },
 
   // ================= COPA LIBERTADORES DA AMÉRICA =================
+  { ano: 2026, comp: "Copa Libertadores da América", campeao: "PAL", vice: "Estudiantes", fonte: "CONMEBOL", obs: "" },
   { ano: 2025, comp: "Copa Libertadores da América", campeao: "FLA", vice: "PAL", fonte: "CONMEBOL", obs: "" },
   { ano: 2024, comp: "Copa Libertadores da América", campeao: "BOT", vice: "CAM", fonte: "CONMEBOL", obs: "" },
   { ano: 2023, comp: "Copa Libertadores da América", campeao: "FLU", vice: "Boca Juniors", fonte: "CONMEBOL", obs: "" },
